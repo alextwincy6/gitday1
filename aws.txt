@@ -1,1 +1,1 @@
-aws
+aws vpc created

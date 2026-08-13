@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 aws ec2 created
+=======
+aws vpc created
+>>>>>>> conflicts
